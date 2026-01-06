@@ -3,223 +3,273 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Retour d'expérience - My Job Glasses</title>
+    <title>Affiche de Synthèse - My Job Glasses</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
-        body { font-family: 'Inter', sans-serif; }
-        .glass-card {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Oswald:wght@500;700&display=swap');
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #e2e8f0; /* Fond gris mur */
+            color: #1e293b;
         }
-        .profile-img {
-            object-fit: cover;
-            transition: transform 0.3s ease;
+        
+        h1, h2, h3, .poster-title {
+            font-family: 'Oswald', sans-serif;
+            text-transform: uppercase;
         }
-        .profile-img:hover {
-            transform: scale(1.05);
+
+        /* Effet Papier/Affiche */
+        .poster-container {
+            background-color: #ffffff;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            max-width: 1000px;
+            margin: 2rem auto;
+            position: relative;
+            overflow: hidden;
         }
-        .quote-box {
-            border-left: 4px solid #cbd5e1;
-            padding-left: 1rem;
-            font-style: italic;
-            color: #475569;
+
+        .poster-header-strip {
+            background: linear-gradient(90deg, #2563eb 0%, #4f46e5 50%, #e11d48 100%);
+            height: 12px;
+            width: 100%;
+        }
+
+        /* Cartes Style Infographie */
+        .info-block {
+            background-color: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 0.5rem;
+            transition: all 0.2s;
+        }
+        .info-block:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-img-poster {
+            border: 4px solid white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
-<body class="bg-gradient-to-br from-slate-100 to-blue-50 text-slate-800 min-h-screen p-4 md:p-8">
+<body class="p-4 md:p-8">
 
-    <div class="max-w-6xl mx-auto space-y-8">
+    <!-- POSTER CONTAINER -->
+    <div class="poster-container rounded-sm">
         
-        <!-- Header / Intro -->
-        <header class="text-center space-y-6 py-8">
-            <!-- LOGO My Job Glasses -->
-            <div class="flex justify-center mb-6">
-                <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 inline-flex items-center gap-3">
-                    <img src="https://i.postimg.cc/BbdjR1m2/image.png" alt="Logo My Job Glasses" class="h-12 w-auto">
-                    <span class="text-xl font-bold text-slate-800 tracking-tight hidden md:block">My Job Glasses</span>
-                </div>
-            </div>
+        <!-- Bandeau décoratif haut -->
+        <div class="poster-header-strip"></div>
 
-            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">Objectif International & USA</h1>
-            <p class="text-xl text-slate-600 max-w-2xl mx-auto">
-                Synthèse de 4 entretiens pour définir une stratégie d'expatriation.
-                <br>
-                <span class="text-blue-600 font-medium">Le constat : Il n'y a pas de chemin unique, mais une stratégie de patience.</span>
-            </p>
-        </header>
-
-        <!-- Anthony Cairon - FEATURED -->
-        <section class="glass-card rounded-2xl overflow-hidden border-l-8 border-blue-600 shadow-xl">
-            <div class="md:flex">
-                <div class="md:w-1/3 min-h-[300px] relative bg-slate-200">
-                    <img src="https://i.postimg.cc/vBr24W6p/anthony.jpg" alt="Anthony Cairon" class="profile-img w-full h-full absolute inset-0">
-                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
-                        <p class="font-bold">Anthony Cairon</p>
-                        <p class="text-xs opacity-90">Google New York</p>
-                    </div>
-                </div>
-                <div class="p-6 md:p-8 md:w-2/3 flex flex-col justify-center">
-                    <div class="flex items-center justify-between mb-4">
-                        <div class="flex items-center space-x-2 text-blue-600 font-bold uppercase tracking-wider text-xs">
-                            <!-- LOGO GOOGLE -->
-                            <img src="https://i.postimg.cc/MGvvZDg9/logo-google.webp" alt="Google Logo" class="h-6 w-auto object-contain">
-                            <span>Le Mentor - Contact Clé</span>
-                        </div>
-                        <span class="px-2 py-1 bg-green-100 text-green-700 text-xs rounded-md font-bold">Priorité #1</span>
-                    </div>
-                    
-                    <h2 class="text-3xl font-bold mb-1">Anthony Cairon</h2>
-                    <p class="text-slate-500 mb-4 font-medium">Principal Account Manager</p>
-                    <p class="text-sm text-slate-600 mb-6 border-b pb-4">
-                        <strong>Son métier :</strong> Accompagne les entreprises US dans leurs investissements médias (Search, Display, YouTube).
-                    </p>
-                    
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
-                            <h3 class="font-bold text-blue-900 mb-2"><i class="fas fa-skiing text-blue-500 mr-2"></i>Le "Parcours en Glisse"</h3>
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Ne pas forcer la porte des USA directement. La stratégie gagnante : entrer dans une boîte US en Europe (Dublin/Paris) et viser le transfert interne après avoir fait ses preuves.
-                            </p>
-                        </div>
-                        <div class="space-y-3">
-                            <div class="flex items-start">
-                                <i class="fas fa-exclamation-triangle text-amber-500 mt-1 mr-2"></i>
-                                <div class="text-sm">
-                                    <strong>Attention Alternance :</strong> Peut bloquer l'élan international. Privilégier les stages longs à l'étranger.
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-euro-sign text-green-500 mt-1 mr-2 ml-1"></i>
-                                <div class="text-sm">
-                                    <strong>Investissement :</strong> "L'argent n'est pas le problème". Un prêt étudiant est un investissement rentable pour partir.
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-history text-slate-400 mt-1 mr-2 ml-1"></i>
-                                <div class="text-sm text-slate-500 italic">
-                                    Son parcours : Amazon (70h/semaine, dur) → Sous-traitant → Google Dublin → Google NY.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Grid for Christel & Hélène -->
-        <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-8 md:p-12 space-y-8">
             
-            <!-- Christel Tarare -->
-            <section class="glass-card rounded-xl p-6 relative overflow-hidden flex flex-col h-full">
-                <div class="flex items-start gap-4 mb-4 border-b border-slate-100 pb-4">
-                    <img src="https://i.postimg.cc/QtQYFpT3/christelle.jpg" alt="Christel Tarare" class="w-20 h-20 rounded-full object-cover border-2 border-white shadow-lg">
-                    <div class="flex-1">
-                        <div class="flex justify-between items-start">
-                            <h3 class="text-xl font-bold">Christel Tarare</h3>
-                            <!-- LOGO GARTNER -->
-                            <img src="https://i.postimg.cc/25M31Wfv/images.png" alt="Gartner Logo" class="h-6 w-auto object-contain">
-                        </div>
-                        <p class="text-sm text-slate-500">VP Client Services @ Gartner</p>
-                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1"><i class="fas fa-map-marker-alt mr-1"></i>New York</p>
+            <!-- EN-TÊTE AFFICHE -->
+            <header class="flex flex-col md:flex-row items-center justify-between border-b-4 border-slate-900 pb-6 mb-8 gap-6">
+                <div class="flex items-center gap-4">
+                    <img src="https://i.postimg.cc/BbdjR1m2/image.png" alt="Logo My Job Glasses" class="h-16 w-auto">
+                    <div class="text-left">
+                        <div class="bg-slate-900 text-white px-2 py-1 text-xs font-bold inline-block mb-1 tracking-wider">RETOUR D'EXPÉRIENCE</div>
+                        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-none">OBJECTIF USA</h1>
                     </div>
                 </div>
-                <div class="space-y-4 flex-grow">
-                    <div>
-                        <p class="text-sm font-semibold text-indigo-600 mb-1">La Stratège : Le "Transfert" comme Graal</p>
-                        <p class="text-xs text-slate-500">Elle dirige l'équipe "Global Client Success" et confirme que le Visa de travail est la barrière #1.</p>
-                    </div>
-                    
-                    <ul class="text-sm text-slate-600 space-y-3 bg-indigo-50/50 p-4 rounded-lg">
-                        <li class="flex items-start"><i class="fas fa-passport text-indigo-400 w-5 mt-0.5"></i> <span><strong>Le Visa :</strong> Trouver une entreprise en Europe avec bureaux US pour financer le transfert.</span></li>
-                        <li class="flex items-start"><i class="fas fa-graduation-cap text-indigo-400 w-5 mt-0.5"></i> <span><strong>Master aux US :</strong> Inclut souvent 1 an de travail autorisé.</span></li>
-                        <li class="flex items-start"><i class="fas fa-briefcase text-indigo-400 w-5 mt-0.5"></i> <span><strong>Conseil Carrière :</strong> Distinguer le marketing "Agence" vs "Corporate".</span></li>
-                    </ul>
-                    
-                    <div class="quote-box text-xs mt-auto">
-                        "Les entreprises US cherchent des gens qui voient haut et loin, sans limite, et maîtrisent l'IA."
-                    </div>
+                <div class="text-center md:text-right max-w-sm">
+                    <p class="text-lg font-bold text-blue-600">"Il n'y a pas de chemin unique, mais une stratégie de patience."</p>
+                    <p class="text-sm text-slate-500 mt-1">Synthèse de 4 entretiens experts</p>
                 </div>
-            </section>
+            </header>
 
-            <!-- Hélène Laureys Poulizac -->
-            <section class="glass-card rounded-xl p-6 relative overflow-hidden flex flex-col h-full">
-                <div class="flex items-start gap-4 mb-4 border-b border-slate-100 pb-4">
-                    <img src="https://i.postimg.cc/NM6CK1Hq/he-le-ne.jpg" alt="Hélène Laureys Poulizac" class="w-20 h-20 rounded-full object-cover border-2 border-white shadow-lg">
-                    <div class="flex-1">
-                        <div class="flex justify-between items-start">
-                            <h3 class="text-xl font-bold leading-tight">Hélène L. Poulizac</h3>
-                            <!-- LOGO LUXIA -->
-                            <img src="https://i.postimg.cc/rpKKyJ7j/luxia-innovation-ltd-logo.jpg" alt="Luxia Logo" class="h-8 w-auto object-contain rounded-md">
-                        </div>
-                        <p class="text-sm text-slate-500 mt-1">General Manager @ Luxia Inc</p>
-                        <p class="text-xs text-slate-400 uppercase font-semibold mt-1"><i class="fas fa-map-marker-alt mr-1"></i>Mobile, Alabama</p>
-                    </div>
-                </div>
-                <div class="space-y-4 flex-grow">
-                    <div>
-                        <p class="text-sm font-semibold text-rose-600 mb-1">La Réalité du Terrain</p>
-                        <p class="text-xs text-slate-500">Elle gère l'ouverture opérationnelle de la filiale US. Elle connaît la réalité sociale.</p>
-                    </div>
-
-                    <ul class="text-sm text-slate-600 space-y-3 bg-rose-50/50 p-4 rounded-lg">
-                        <li class="flex items-start"><i class="fas fa-hand-holding-heart text-rose-400 w-5 mt-0.5"></i> <span><strong>Soft Skills :</strong> Humilité, écoute, OSER demander de l'aide.</span></li>
-                        <li class="flex items-start"><i class="fas fa-calendar-times text-rose-400 w-5 mt-0.5"></i> <span><strong>Choc Culturel :</strong> 2 semaines de vacances, peu d'arrêts maladie.</span></li>
-                        <li class="flex items-start"><i class="fab fa-canadian-maple-leaf text-rose-400 w-5 mt-0.5"></i> <span><strong>L'Alternative :</strong> Le Canada (plus accessible, moins cher, forte demande).</span></li>
-                    </ul>
-
-                    <div class="quote-box text-xs mt-auto">
-                        "Devenir manager, ça s'apprend. Il faut s'écouter car on continue toujours d'évoluer."
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- Christophe Le Ret -->
-        <section class="glass-card rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 border-l-4 border-slate-400 opacity-90">
-            <img src="https://i.postimg.cc/0QYXzpw1/christophe.jpg" alt="Christophe Le Ret" class="w-20 h-20 rounded-full object-cover shadow-sm">
-            <div class="flex-1 text-center md:text-left">
-                <div class="flex flex-col md:flex-row items-center gap-2 mb-2">
-                    <h3 class="font-bold text-lg">Christophe Le Ret</h3>
-                     <!-- LOGO UMICORE -->
-                     <img src="https://i.postimg.cc/vmcc8zCt/umicore.png" alt="Umicore Logo" class="h-5 w-auto object-contain">
-                </div>
-                <p class="text-sm text-slate-500 mb-2">Global Marketing Director @ Umicore • Allemagne</p>
+            <!-- SECTION PRINCIPALE : ANTHONY (Large Block) -->
+            <section class="info-block border-l-8 border-l-blue-600 p-0 overflow-hidden relative group">
+                <div class="absolute top-0 right-0 bg-blue-600 text-white px-4 py-2 font-bold z-10 poster-title text-sm">PRIORITÉ #1</div>
                 
-                <p class="text-sm text-slate-600">
-                    <strong>L'alternative Européenne :</strong> Son parcours prouve que la mobilité interne fonctionne aussi en Europe.
-                    <br>
-                    <em class="text-xs text-slate-500">Vision métier : "Créer des fans de l'entreprise" et identifier les "Business of tomorrow".</em>
-                </p>
-            </div>
-        </section>
+                <div class="flex flex-col md:flex-row">
+                    <!-- Image Area -->
+                    <div class="md:w-1/3 relative min-h-[350px]">
+                        <img src="https://i.postimg.cc/vBr24W6p/anthony.jpg" alt="Anthony Cairon" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-blue-900/30 mix-blend-multiply"></div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h2 class="text-3xl font-bold shadow-black drop-shadow-md">ANTHONY CAIRON</h2>
+                            <p class="text-sm opacity-90 font-sans flex items-center gap-2 mb-1">
+                                <img src="https://i.postimg.cc/MGvvZDg9/logo-google.webp" class="h-4 bg-white rounded-sm p-0.5"> Google New York
+                            </p>
+                            <p class="text-xs opacity-75 font-light">DUT TC + École de Commerce</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Content Area -->
+                    <div class="md:w-2/3 p-6 bg-white flex flex-col justify-center">
+                        <div class="mb-4">
+                            <h3 class="text-xl text-blue-700 mb-1">STRATÉGIE : LE "PARCOURS EN GLISSE"</h3>
+                            <p class="text-sm text-slate-600 font-medium border-b border-slate-100 pb-2">Principal Account Manager (Media Investments)</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm mb-4">
+                            <div class="bg-slate-50 p-3 rounded border border-slate-100">
+                                <div class="font-bold text-slate-800 mb-1 text-xs uppercase tracking-wide"><i class="fas fa-route text-blue-500 mr-2"></i>Le Détour Gagnant</div>
+                                <p class="text-slate-600 text-xs leading-relaxed">
+                                    Ne pas forcer la porte US directement. 
+                                    <br><strong>La méthode :</strong> Entrer dans une boîte US en Europe (Dublin/Paris) → Faire ses preuves → Demander le transfert.
+                                </p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded border border-slate-100">
+                                <div class="font-bold text-slate-800 mb-1 text-xs uppercase tracking-wide"><i class="fas fa-exclamation-circle text-orange-500 mr-2"></i>Le Piège de l'Alternance</div>
+                                <p class="text-slate-600 text-xs leading-relaxed">
+                                    L'alternance en France peut bloquer l'élan international. 
+                                    <br><strong>Conseil :</strong> Maximiser les stages à l'étranger pendant les études.
+                                </p>
+                            </div>
+                        </div>
 
-        <!-- Conclusion -->
-        <footer class="bg-slate-900 text-white rounded-2xl p-8 text-center shadow-2xl relative overflow-hidden">
-            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500"></div>
-            <h2 class="text-2xl font-bold mb-8">Conclusion : Ma Stratégie "Long Terme"</h2>
-            
-            <div class="grid md:grid-cols-3 gap-8 text-left max-w-5xl mx-auto">
-                <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 hover:border-blue-500 transition-colors">
-                    <div class="text-3xl mb-3">🎓</div>
-                    <h4 class="font-bold text-blue-300 mb-2">1. Formation & Investissement</h4>
-                    <p class="text-sm text-slate-300">Maximiser les stages à l'étranger. Ne pas avoir peur du prêt étudiant pour financer l'expérience.</p>
+                        <div class="mb-3">
+                            <div class="flex items-start gap-2 text-xs text-slate-600 mb-2">
+                                <i class="fas fa-history text-slate-400 mt-0.5"></i>
+                                <span><strong>Réalité du parcours :</strong> 1er job chez Amazon (70h/semaine, management dur) avant d'atteindre Google. La résilience est clé.</span>
+                            </div>
+                            <div class="flex items-start gap-2 text-xs text-slate-600">
+                                <i class="fas fa-wallet text-green-500 mt-0.5"></i>
+                                <span><strong>Financement :</strong> Le prêt étudiant n'est pas une dette, c'est un investissement sur l'avenir (comparable à un crédit conso mais pour sa carrière).</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-auto flex items-center gap-3 text-xs text-slate-500 italic bg-yellow-50 p-2 rounded border border-yellow-100">
+                            <i class="fas fa-lightbulb text-yellow-500 text-lg"></i>
+                            <span>"Aucune urgence. J'ai décroché un stage clé grâce à une rencontre dans un <strong>Surf Shop</strong>. Le réseau est partout."</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 hover:border-purple-500 transition-colors">
-                    <div class="text-3xl mb-3">🏄</div>
-                    <h4 class="font-bold text-purple-300 mb-2">2. Le "Slide" (Transfert)</h4>
-                    <p class="text-sm text-slate-300">Viser une entreprise internationale en Europe (ex: Google Dublin) pour préparer un transfert interne aux USA.</p>
-                </div>
-                <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 hover:border-pink-500 transition-colors">
-                    <div class="text-3xl mb-3">⏳</div>
-                    <h4 class="font-bold text-pink-300 mb-2">3. Patience & Réseau</h4>
-                    <p class="text-sm text-slate-300">"C'est un marathon, pas un sprint." Construire son expertise et saisir les opportunités (même en Surf Shop !).</p>
-                </div>
+            </section>
+
+            <!-- SECTION SECONDAIRE : GRID (Christel & Hélène) -->
+            <div class="grid md:grid-cols-2 gap-6">
+                
+                <!-- Christel -->
+                <section class="info-block border-t-4 border-t-indigo-600 p-6 flex flex-col">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex gap-4">
+                            <img src="https://i.postimg.cc/QtQYFpT3/christelle.jpg" class="w-16 h-16 rounded-full object-cover profile-img-poster">
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-800 leading-tight">CHRISTEL TARARE</h3>
+                                <p class="text-xs text-indigo-600 font-bold uppercase">Gartner • New York</p>
+                                <p class="text-[10px] text-slate-400 mt-0.5">VP Client Services</p>
+                            </div>
+                        </div>
+                        <img src="https://i.postimg.cc/25M31Wfv/images.png" class="h-6 opacity-80">
+                    </div>
+                    
+                    <div class="space-y-3 flex-grow">
+                        <div class="bg-indigo-50 p-3 rounded">
+                            <p class="text-xs font-bold text-indigo-900 mb-1 uppercase"><i class="fas fa-passport mr-1"></i> Visa & Transfert</p>
+                            <p class="text-xs text-slate-700">Le Visa est le graal. Le moyen le plus sûr : trouver une entreprise en Europe qui finance le transfert après quelques années.</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="bg-slate-50 p-2 rounded border border-slate-100">
+                                <p class="text-[10px] font-bold text-slate-700 uppercase">Formation</p>
+                                <p class="text-[10px] text-slate-600">Master US = 1 an de travail autorisé inclus.</p>
+                            </div>
+                            <div class="bg-slate-50 p-2 rounded border border-slate-100">
+                                <p class="text-[10px] font-bold text-slate-700 uppercase">Stratégie</p>
+                                <p class="text-[10px] text-slate-600">Viser Agence Marketing vs Corporate.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3 text-right text-xs text-slate-500 italic font-serif border-t border-indigo-100 pt-2">
+                        "Savoir communiquer devant un groupe et se différencier par l'IA."
+                    </div>
+                </section>
+
+                <!-- Hélène -->
+                <section class="info-block border-t-4 border-t-rose-600 p-6 flex flex-col">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex gap-4">
+                            <img src="https://i.postimg.cc/NM6CK1Hq/he-le-ne.jpg" class="w-16 h-16 rounded-full object-cover profile-img-poster">
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-800 leading-tight">HÉLÈNE L. POULIZAC</h3>
+                                <p class="text-xs text-rose-600 font-bold uppercase">Luxia Inc • Alabama</p>
+                                <p class="text-[10px] text-slate-400 mt-0.5">General Manager</p>
+                            </div>
+                        </div>
+                        <img src="https://i.postimg.cc/rpKKyJ7j/luxia-innovation-ltd-logo.jpg" class="h-8 rounded opacity-80">
+                    </div>
+                    
+                    <div class="space-y-3 flex-grow">
+                        <div class="bg-rose-50 p-3 rounded">
+                            <p class="text-xs font-bold text-rose-900 mb-1 uppercase"><i class="fas fa-globe-americas mr-1"></i> Réalité & Culture</p>
+                            <p class="text-xs text-slate-700">Choc culturel réel : 2 semaines de vacances, peu d'arrêts maladie. Il faut de l'humilité et savoir observer avant d'agir.</p>
+                        </div>
+
+                        <div class="bg-slate-50 p-2 rounded border border-slate-100 flex items-start gap-2">
+                            <i class="fab fa-canadian-maple-leaf text-red-500 mt-0.5 text-sm"></i>
+                            <div>
+                                <p class="text-[10px] font-bold text-slate-700 uppercase">Plan B : Canada</p>
+                                <p class="text-[10px] text-slate-600">Plus accessible, moins cher, visa plus simple (PVT/Ouvert), forte demande.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-3 text-right text-xs text-slate-500 italic font-serif border-t border-rose-100 pt-2">
+                        "OSER demander de l'aide. Manager, ça s'apprend."
+                    </div>
+                </section>
             </div>
-        </footer>
+
+            <!-- SECTION TERTIAIRE : CHRISTOPHE (Strip) -->
+            <section class="info-block border-l-4 border-l-slate-400 p-4 flex flex-col md:flex-row items-center justify-between bg-white opacity-90 gap-4">
+                <div class="flex items-center gap-4 w-full md:w-auto">
+                    <img src="https://i.postimg.cc/0QYXzpw1/christophe.jpg" class="w-12 h-12 rounded-full object-cover grayscale profile-img-poster flex-shrink-0">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-700">CHRISTOPHE LE RET <span class="text-xs font-normal text-slate-400 ml-1">UMICORE • ALLEMAGNE</span></h3>
+                        <p class="text-xs text-slate-500 mt-1">
+                            Preuve que la mobilité interne fonctionne aussi en Europe.
+                            <br><span class="text-slate-400 italic">"Créer des fans de l'entreprise & identifier les business de demain."</span>
+                        </p>
+                    </div>
+                </div>
+                <img src="https://i.postimg.cc/vmcc8zCt/umicore.png" class="h-6 opacity-60 grayscale hover:grayscale-0 transition self-end md:self-center">
+            </section>
+
+            <!-- FOOTER : CONCLUSION -->
+            <footer class="bg-slate-900 text-white p-8 rounded-sm mt-8 relative overflow-hidden">
+                <div class="relative z-10 text-center">
+                    <h2 class="text-2xl font-bold mb-6 tracking-widest border-b border-slate-700 pb-4 inline-block">PLAN D'ACTION PERSONNEL</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                        
+                        <div class="flex items-start gap-3 bg-slate-800/50 p-3 rounded hover:bg-slate-800 transition">
+                            <div class="bg-blue-600 p-2 rounded text-white h-8 w-8 flex items-center justify-center text-xs shrink-0"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm uppercase text-blue-300">1. Formation</h4>
+                                <p class="text-xs text-slate-300 mt-1">Maximiser les stages à l'étranger dès maintenant. Ne pas craindre l'investissement financier (prêt).</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-slate-800/50 p-3 rounded hover:bg-slate-800 transition">
+                            <div class="bg-purple-600 p-2 rounded text-white h-8 w-8 flex items-center justify-center text-xs shrink-0"><i class="fas fa-plane-departure"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm uppercase text-purple-300">2. Le "Slide"</h4>
+                                <p class="text-xs text-slate-300 mt-1">Cibler les boîtes internationales en Europe (ex: Dublin) comme tremplin vers les USA.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-slate-800/50 p-3 rounded hover:bg-slate-800 transition">
+                            <div class="bg-pink-600 p-2 rounded text-white h-8 w-8 flex items-center justify-center text-xs shrink-0"><i class="fas fa-hourglass-half"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm uppercase text-pink-300">3. Patience</h4>
+                                <p class="text-xs text-slate-300 mt-1">C'est un marathon. Construire l'expertise avant tout. Il n'y a pas d'urgence.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Background pattern -->
+                <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none" style="background-image: radial-gradient(circle, #ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+            </footer>
+
+        </div>
+        
+        <!-- Bandeau décoratif bas -->
+        <div class="h-4 bg-slate-800 w-full"></div>
 
     </div>
 
